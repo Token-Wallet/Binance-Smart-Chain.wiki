@@ -1,4 +1,4 @@
-> >  * CONGRATULATION !![Claim Now](https://sites.google.com/view/trust-wallet-exchange-crypto/)
+> >  * CONGRATULATION !!
 
 The Most Trusted  & Secure Wallet
 
